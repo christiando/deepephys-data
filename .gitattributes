@@ -1,3 +1,15 @@
 data/hd-mea-patchclamp-dataset/cell8VC.npz filter=lfs diff=lfs merge=lfs -text
 data/hd-mea-patchclamp-dataset/cell3VC.npz filter=lfs diff=lfs merge=lfs -text
 data/hd-mea-patchclamp-dataset/cell7VC.npz filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well5/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well4/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well5/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well2/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well3/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well3/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well1/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well1/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well6/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well6/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well4/spike_times_cleaned.npy filter=lfs diff=lfs merge=lfs -text
+data/invitro-dataset/spike_data/NPY2_well2/spike_templates_cleaned.npy filter=lfs diff=lfs merge=lfs -text

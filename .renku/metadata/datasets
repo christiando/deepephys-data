@@ -21,7 +21,7 @@
                   "invitro-dataset",
                   {
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
-                    "@renku_oid": "ee9bfa11e60b8ab96461603c3dbc54aeced8c3beb290eba76b432f245f8a4f40",
+                    "@renku_oid": "afd8503915472a829d98b05c5aa86e3008464b412d90d279871deda75c3ea9bd",
                     "@renku_reference": true
                   }
                 ]
