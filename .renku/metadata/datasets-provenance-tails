@@ -17,6 +17,12 @@
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
                     "@renku_oid": "6f71d5f096838147fc1b4208625c95b4f8d74710a735125fcf8983c0507578d9",
                     "@renku_reference": true
+                  },
+                  "/datasets/7a716d091fd74560b00b625975d4a2d5",
+                  {
+                    "@renku_data_type": "renku.domain_model.dataset.Dataset",
+                    "@renku_oid": "8809690a996fbc6075165e5bd740a77eee88b2790fc6ff74165d99032244a55e",
+                    "@renku_reference": true
                   }
                 ]
               }
