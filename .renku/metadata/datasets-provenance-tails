@@ -18,10 +18,10 @@
                     "@renku_oid": "6f71d5f096838147fc1b4208625c95b4f8d74710a735125fcf8983c0507578d9",
                     "@renku_reference": true
                   },
-                  "/datasets/a4619151212d4c45a09b6bc79baf7904",
+                  "/datasets/968982de05f94a0181b251865331d3c2",
                   {
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
-                    "@renku_oid": "e0ff9a10a51cdf41253ed7328a6ad95441827bc9ffc36077020eb5b439bc539e",
+                    "@renku_oid": "666d1ed16ca3bbf596f3d1b70e1cd0eaba8f7b65d7e886dc99c13b113db0c758",
                     "@renku_reference": true
                   }
                 ]
