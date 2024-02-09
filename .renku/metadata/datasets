@@ -15,7 +15,7 @@
                   "div-dataset",
                   {
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
-                    "@renku_oid": "8809690a996fbc6075165e5bd740a77eee88b2790fc6ff74165d99032244a55e",
+                    "@renku_oid": "327c0d09d383806868f2fd168da706f9047c5aa2961ee532dd4a7acf9fc5b092",
                     "@renku_reference": true
                   },
                   "hd-mea-patchclamp-dataset",
