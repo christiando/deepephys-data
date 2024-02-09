@@ -12,10 +12,10 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
-                  "/datasets/1b0b9c844ed24753a92eb6d5bee6dd16",
+                  "/datasets/3f68e4bb8095404e9a68d0acb5677318",
                   {
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
-                    "@renku_oid": "4aa786fceb510d260c5d0f17a493db5fbd59bf65f0fe1122020948b5fc1f45f1",
+                    "@renku_oid": "2d344822ad1bf06630a0101484fa153c00ada62f18cd0592c9f2a105a550ea6a",
                     "@renku_reference": true
                   }
                 ]
