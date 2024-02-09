@@ -17,6 +17,12 @@
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
                     "@renku_oid": "6f71d5f096838147fc1b4208625c95b4f8d74710a735125fcf8983c0507578d9",
                     "@renku_reference": true
+                  },
+                  "invitro-dataset",
+                  {
+                    "@renku_data_type": "renku.domain_model.dataset.Dataset",
+                    "@renku_oid": "ee9bfa11e60b8ab96461603c3dbc54aeced8c3beb290eba76b432f245f8a4f40",
+                    "@renku_reference": true
                   }
                 ]
               }
