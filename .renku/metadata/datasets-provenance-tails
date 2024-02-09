@@ -12,16 +12,16 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
-                  "/datasets/543a2750ab46492399e779cf5759afe3",
-                  {
-                    "@renku_data_type": "renku.domain_model.dataset.Dataset",
-                    "@renku_oid": "327c0d09d383806868f2fd168da706f9047c5aa2961ee532dd4a7acf9fc5b092",
-                    "@renku_reference": true
-                  },
                   "/datasets/7163074daf254f92bb6a3f13a7d52a51",
                   {
                     "@renku_data_type": "renku.domain_model.dataset.Dataset",
                     "@renku_oid": "6f71d5f096838147fc1b4208625c95b4f8d74710a735125fcf8983c0507578d9",
+                    "@renku_reference": true
+                  },
+                  "/datasets/a4619151212d4c45a09b6bc79baf7904",
+                  {
+                    "@renku_data_type": "renku.domain_model.dataset.Dataset",
+                    "@renku_oid": "e0ff9a10a51cdf41253ed7328a6ad95441827bc9ffc36077020eb5b439bc539e",
                     "@renku_reference": true
                   }
                 ]
